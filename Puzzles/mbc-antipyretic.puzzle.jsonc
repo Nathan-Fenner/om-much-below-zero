@@ -1,0 +1,66 @@
+{
+  "Id": "mbc-antipyretic",
+  "Name": "\u003CANTIPYRETIC\u003E",
+  "Permissions": "LifeAndDeath, Disposal, CoreTools",
+  "Inputs": [
+    {
+      "Atoms": {
+        "0,0": { "Type": "much_below_zero:ice" },
+        "1,0": { "Type": "om:air" }
+      },
+      "Bonds": [
+        {
+          "Types": ["om:standard"],
+          "Pos1": { "Q": 0, "R": 0 },
+          "Pos2": { "Q": 1, "R": 0 }
+        }
+      ]
+    },
+    { "Atoms": { "0,0": { "Type": "om:salt" } } }
+  ],
+  "Outputs": [
+    {
+      "Atoms": {
+        "0,0": { "Type": "much_below_zero:ice" },
+        "-1,1": { "Type": "om:vitae" },
+        "0,1": { "Type": "om:salt" },
+        "-1,0": { "Type": "om:salt" },
+        "1,0": { "Type": "om:salt" },
+        "0,-1": { "Type": "om:salt" },
+        "1,-1": { "Type": "om:vitae" }
+      },
+      "Bonds": [
+        {
+          "Types": ["om:standard"],
+          "Pos1": { "Q": 0, "R": 0 },
+          "Pos2": { "Q": 1, "R": 0 }
+        },
+        {
+          "Types": ["om:standard"],
+          "Pos1": { "Q": 0, "R": 0 },
+          "Pos2": { "Q": 0, "R": 1 }
+        },
+        {
+          "Types": ["om:standard"],
+          "Pos1": { "Q": -1, "R": 1 },
+          "Pos2": { "Q": 0, "R": 0 }
+        },
+        {
+          "Types": ["om:standard"],
+          "Pos1": { "Q": -1, "R": 0 },
+          "Pos2": { "Q": 0, "R": 0 }
+        },
+        {
+          "Types": ["om:standard"],
+          "Pos1": { "Q": 0, "R": -1 },
+          "Pos2": { "Q": 0, "R": 0 }
+        },
+        {
+          "Types": ["om:standard"],
+          "Pos1": { "Q": 0, "R": 0 },
+          "Pos2": { "Q": 1, "R": -1 }
+        }
+      ]
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 {
-  "mod_id": "template_modid",
+  "mod_id": "much_below_zero",
   "version": "0.0.1",
   "mod_page_url": "",
-  "dll": "TemplateMod.dll",
+  "dll": "MuchBelowZeroMod.dll",
   "authors": [],
-  "icon": "textures/template_modid/icon",
+  "icon": "textures/much_below_zero/mod_icon",
   "mappings": "",
   "dependencies": {
     "quintessential_core": "[0.7.0,)",

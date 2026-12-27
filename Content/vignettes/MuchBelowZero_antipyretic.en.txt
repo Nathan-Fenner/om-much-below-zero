@@ -1,0 +1,13 @@
+Bob: Are you sure I should be programming the machine?
+Alice: It's fine, you're just shuffling some atoms around.
+Bob: Maybe, but it's medicine!
+Alice: Oh please, it just lowers a fever. It's not like it cures a disease. And the tricky alchemical bits have already been worked out.
+Bob: I mean, I guess, but-
+Alice: I told you it's fine. I need to attend a meeting; I'll be back to review the functioning alchemical engine afterward.
+
+-----------
+
+Bob: These ice atoms are a bit temperamental.
+Alice: What do you mean?
+Bob: If the machine tries to manipulate them, it freezes in place. Are you sure I should be working on this?
+Alice: You're the technician. If someone broke the machine I'd just be calling you to fix it anyway.

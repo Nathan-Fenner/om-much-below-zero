@@ -1,9 +1,16 @@
 {
-  "template_modid": {
-    "": "Template Mod",
-    "description": "This mod is the _Template Mod_, or someone *forgot* to exchange the description.",
+  "much_below_zero": {
+    "": "Much Below Zero Mod",
+    "description": "A mod that takes Opus Magnum to a place that is very, very cold.",
     "atoms": {
       "test_atom": "Test Atom"
-    }
+    },
+    "parts": {
+      "thermal_radiator": "Thermal Radiator",
+      "thermal_radiator.description": "The thermal radiator consumes atoms of elemental fire to momentarily allow adjacent glyphs to activate, even in freezing temperatures."
+    },
+    "permission_sections": "Much Below Zero Rules and Mechanisms",
+    "permissions.cold": "Freezing Conditions",
+    "permissions.thermal_radiator": "Thermal Radiator"
   }
 }

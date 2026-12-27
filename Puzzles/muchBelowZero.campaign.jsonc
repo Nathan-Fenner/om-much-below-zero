@@ -1,0 +1,59 @@
+{
+  "Title": "Much Below Zero",
+  "Chapters": [
+    {
+      "Title": "Prologue",
+      "Name": "Airship Travel",
+      "Location": "The Downriver Quarters",
+      "Items": [
+        {
+          "Id": "MuchBelowZero_empty",
+          "Name": "Notice of Reassignment",
+          "Type": "Letter",
+          "IconSmall": "textures/puzzle_select/icon_document_small",
+          "Icon": "textures/puzzle_select/icon_document",
+          "Document": {
+            "Items": [
+              {
+                "Texture": "textures/documents/letter_7",
+                "Alignment": "Center"
+              },
+              {
+                "Section": 0,
+                "Alignment": "TopLeft",
+                "Offset": { "X": -450, "Y": 155 },
+                "Font": "Cormorant 12.75",
+                "LineWidth": 900
+              },
+              {
+                "Section": 1,
+                "Alignment": "TopLeft",
+                "Offset": { "X": -400, "Y": -170 },
+                "Font": "Cormorant 12.75"
+              }
+            ]
+          }
+        }
+        // {
+        //   "Id": "mbc-antipyretic",
+        //   "Name": "TODO",
+        //   "Type": "Puzzle",
+        //   // "IconSmall": "textures/my_campaign/puzzle_select/special_small",
+        //   "UnlockRequirement": {
+        //     "Type": "Single",
+        //     "Id": "MuchBelowZero_doc_0"
+        //   }
+        // }
+      ],
+      "Background": "textures/cinematic/backgrounds/greathall_a",
+      "LockedIcon": "textures/puzzle_select/chapter_locked_0",
+      "UnlockedIcon": "textures/puzzle_select/chapter_unlocked_0",
+      "HoverIcon": "textures/puzzle_select/chapter_hover_0",
+      "GemIcon": "textures/puzzle_select/chapter_gem_0",
+      "ButtonOffset": {
+        "X": 118,
+        "Y": 62
+      }
+    }
+  ]
+}
