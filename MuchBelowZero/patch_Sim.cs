@@ -11,14 +11,8 @@ class patch_Sim : Sim
 
 
     [MonoModIgnore]
-    private extern void PlaySound(Sound sound);
-
-    public void PublicPlaySound(Sound sound)
-    {
-        this.PlaySound(sound);
-    }
-
-
+    [MonoModPublic]
+    public extern void PlaySound(Sound sound);
 
     public bool CanRunPart(Part part)
     {

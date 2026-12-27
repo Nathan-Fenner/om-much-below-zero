@@ -8,12 +8,17 @@
       "Items": [
         {
           "Id": "mbc-antipyretic",
-          "Name": "TODO",
           "Type": "Puzzle",
+          "Puzzle": "mbc-antipyretic",
+          "Name": "Fever Reducer",
+          "Music": "music/Solving3",
+          "Fanfare": "sounds/fanfare_solving3",
           // "IconSmall": "textures/my_campaign/puzzle_select/special_small",
           "UnlockRequirement": {
             "Type": "Nothing"
-          }
+          },
+          "IconSmall": "textures/puzzle_select/icon_tutorial_small",
+          "Icon": "textures/puzzle_select/icon_tutorial"
         }
       ],
       "Background": "textures/cinematic/backgrounds/greathall_a",

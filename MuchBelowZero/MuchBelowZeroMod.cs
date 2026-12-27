@@ -227,7 +227,7 @@ internal class MuchBelowZeroMod : QuintessentialMod, IDataMod
                         {
                             arm_part.Value.hasHalted = true;
                             arm_part.Value.AddComponent(new FrozenComponent());
-                            ((patch_Sim)(object)sim).PublicPlaySound(freeze_failure_sound);
+                            ((patch_Sim)(object)sim).PlaySound(freeze_failure_sound);
                             break;
                         }
                     }
@@ -279,7 +279,7 @@ internal class MuchBelowZeroMod : QuintessentialMod, IDataMod
 
             if (did_melt)
             {
-                ((patch_Sim)(object)sim).PublicPlaySound(melt_sound);
+                ((patch_Sim)(object)sim).PlaySound(melt_sound);
             }
 
 
@@ -337,7 +337,7 @@ internal class MuchBelowZeroMod : QuintessentialMod, IDataMod
                             if (water_molecule.AddBond(BondTypes.standard, ice.GetValue().pos, atom_ref.GetValue().pos, bond_effect))
                             {
                                 // Play bond animation and sound
-                                ((patch_Sim)sim).PublicPlaySound(Assets.sounds.glyph_bonding);
+                                ((patch_Sim)sim).PlaySound(Assets.sounds.glyph_bonding);
                             }
                             else
                             {
@@ -369,7 +369,7 @@ internal class MuchBelowZeroMod : QuintessentialMod, IDataMod
 
             if (did_freeze)
             {
-                ((patch_Sim)(object)sim).PublicPlaySound(freeze_failure_sound);
+                ((patch_Sim)(object)sim).PlaySound(freeze_failure_sound);
             }
 
             // Decay any ancient atoms not adjacent to ice.
@@ -451,16 +451,16 @@ internal class MuchBelowZeroMod : QuintessentialMod, IDataMod
         // Load portraits for the campaign
         Log.Info("[MuchBelowZero] Adding portraits");
         Portraits.portraits.Add("Bob", new Portrait(
-            Translations.Translate("much_below_zero.characters.talma"),
-            AssetLoaderHelper.LoadTexture("textures/much_below_zero/portraits/bob_small") /* Cutscene Portrait */,
-            AssetLoaderHelper.LoadTexture("textures/much_below_zero/portraits/bob_large") /* Story Lore Portrait */,
+            Translations.Translate("much_below_zero.characters.bob"),
+            AssetLoaderHelper.LoadTexture("textures/much_below_zero/portraits/bob_large") /* Cutscene Portrait */,
+            AssetLoaderHelper.LoadTexture("textures/much_below_zero/portraits/bob_small") /* Level Dialog Portrait */,
             Color.FromHex(0x66ffdd),
             isLeftSide: true
         ));
         Portraits.portraits.Add("Alice", new Portrait(
-            Translations.Translate("much_below_zero.characters.talma"),
-            AssetLoaderHelper.LoadTexture("textures/much_below_zero/portraits/alice_small") /* Cutscene Portrait */,
-            AssetLoaderHelper.LoadTexture("textures/much_below_zero/portraits/alice_large") /* Story Lore Portrait */,
+            Translations.Translate("much_below_zero.characters.alice"),
+            AssetLoaderHelper.LoadTexture("textures/much_below_zero/portraits/alice_large") /* Cutscene Portrait */,
+            AssetLoaderHelper.LoadTexture("textures/much_below_zero/portraits/alice_small") /* Story Lore Portrait */,
             Color.FromHex(0xffaa55),
             isLeftSide: true
         ));
