@@ -1,0 +1,25 @@
+{
+  "Id": "mbz-stabilized-water",
+  "Name": "\u003CSTABILIZED WATER\u003E",
+  "Permissions": "Projection, Purification, CoreTools",
+  "CustomPermissions": [
+    "much_below_zero:cold",
+    "much_below_zero:thermal_radiator"
+  ],
+  "Inputs": [
+    { "Atoms": { "0,0": { "Type": "om:water" } } },
+    { "Atoms": { "0,0": { "Type": "om:fire" } } }
+  ],
+  "Outputs": [
+    {
+      "Atoms": { "1,0": { "Type": "om:water" }, "0,0": { "Type": "om:salt" } },
+      "Bonds": [
+        {
+          "Types": ["om:standard"],
+          "Pos1": { "Q": 0, "R": 0 },
+          "Pos2": { "Q": 1, "R": 0 }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "Id": "c324869331858905",
+  "Name": "\u003CREGAL ICE\u003E",
+  "Permissions": "Projection, Purification, CoreTools",
+  "Inputs": [
+    { "Atoms": { "0,0": { "Type": "much_below_zero:ice" } } },
+    { "Atoms": { "0,0": { "Type": "om:water" } } },
+    { "Atoms": { "0,0": { "Type": "om:quicksilver" } } },
+    { "Atoms": { "0,0": { "Type": "om:silver" } } }
+  ],
+  "Outputs": [
+    {
+      "Atoms": {
+        "-1,0": { "Type": "much_below_zero:ice" },
+        "-1,1": { "Type": "much_below_zero:ice" },
+        "0,1": { "Type": "much_below_zero:ice" },
+        "1,0": { "Type": "much_below_zero:ice" },
+        "0,-1": { "Type": "much_below_zero:ice" },
+        "0,0": { "Type": "om:gold" }
+      },
+      "Bonds": [
+        {
+          "Types": ["om:standard"],
+          "Pos1": { "Q": 0, "R": 1 },
+          "Pos2": { "Q": 1, "R": 0 }
+        },
+        {
+          "Types": ["om:standard"],
+          "Pos1": { "Q": -1, "R": 1 },
+          "Pos2": { "Q": 0, "R": 1 }
+        },
+        {
+          "Types": ["om:standard"],
+          "Pos1": { "Q": -1, "R": 0 },
+          "Pos2": { "Q": -1, "R": 1 }
+        },
+        {
+          "Types": ["om:standard"],
+          "Pos1": { "Q": -1, "R": 0 },
+          "Pos2": { "Q": 0, "R": -1 }
+        },
+        {
+          "Types": ["om:standard"],
+          "Pos1": { "Q": -1, "R": 1 },
+          "Pos2": { "Q": 0, "R": 0 }
+        }
+      ]
+    }
+  ]
+}

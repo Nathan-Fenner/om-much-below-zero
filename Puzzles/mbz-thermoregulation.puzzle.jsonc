@@ -1,7 +1,11 @@
 {
-  "Id": "mbc-antipyretic",
-  "Name": "\u003CANTIPYRETIC\u003E",
+  "Id": "mbz-thermoregulation",
+  "Name": "\u003CTHERMOREGULATION DRUG\u003E",
   "Permissions": "LifeAndDeath, Disposal, CoreTools",
+  "CustomPermissions": [
+    "much_below_zero:cold",
+    "much_below_zero:thermal_radiator"
+  ],
   "Inputs": [
     {
       "Atoms": {
@@ -16,20 +20,26 @@
         }
       ]
     },
-    { "Atoms": { "0,0": { "Type": "om:salt" } } }
+    { "Atoms": { "0,0": { "Type": "om:fire" } } },
+    { "Atoms": { "0,0": { "Type": "om:fire" } } }
   ],
   "Outputs": [
     {
       "Atoms": {
-        "0,0": { "Type": "much_below_zero:ice" },
-        "-1,1": { "Type": "om:vitae" },
-        "0,1": { "Type": "om:salt" },
-        "-1,0": { "Type": "om:salt" },
-        "1,0": { "Type": "om:salt" },
-        "0,-1": { "Type": "om:salt" },
-        "1,-1": { "Type": "om:vitae" }
+        "0,0": { "Type": "om:vitae" },
+        "0,1": { "Type": "om:vitae" },
+        "0,-1": { "Type": "om:vitae" },
+        "1,0": { "Type": "om:fire" },
+        "1,-1": { "Type": "om:fire" },
+        "-1,1": { "Type": "much_below_zero:ice" },
+        "-1,0": { "Type": "much_below_zero:ice" }
       },
       "Bonds": [
+        {
+          "Types": ["om:standard"],
+          "Pos1": { "Q": 0, "R": 0 },
+          "Pos2": { "Q": 0, "R": 1 }
+        },
         {
           "Types": ["om:standard"],
           "Pos1": { "Q": 0, "R": 0 },
@@ -38,11 +48,11 @@
         {
           "Types": ["om:standard"],
           "Pos1": { "Q": 0, "R": 0 },
-          "Pos2": { "Q": 0, "R": 1 }
+          "Pos2": { "Q": 1, "R": -1 }
         },
         {
           "Types": ["om:standard"],
-          "Pos1": { "Q": -1, "R": 1 },
+          "Pos1": { "Q": 0, "R": -1 },
           "Pos2": { "Q": 0, "R": 0 }
         },
         {
@@ -52,13 +62,8 @@
         },
         {
           "Types": ["om:standard"],
-          "Pos1": { "Q": 0, "R": -1 },
+          "Pos1": { "Q": -1, "R": 1 },
           "Pos2": { "Q": 0, "R": 0 }
-        },
-        {
-          "Types": ["om:standard"],
-          "Pos1": { "Q": 0, "R": 0 },
-          "Pos2": { "Q": 1, "R": -1 }
         }
       ]
     }

@@ -462,10 +462,17 @@ internal class MuchBelowZeroMod : QuintessentialMod, IDataMod
             AssetLoaderHelper.LoadTexture("textures/much_below_zero/portraits/alice_large") /* Cutscene Portrait */,
             AssetLoaderHelper.LoadTexture("textures/much_below_zero/portraits/alice_small") /* Story Lore Portrait */,
             Color.FromHex(0xffaa55),
-            isLeftSide: true
+            isLeftSide: false
+        ));
+        Portraits.portraits.Add("Susan", new Portrait(
+            Translations.Translate("much_below_zero.characters.susan"),
+            AssetLoaderHelper.LoadTexture("textures/much_below_zero/portraits/susan_large") /* Cutscene Portrait */,
+            AssetLoaderHelper.LoadTexture("textures/much_below_zero/portraits/susan_small") /* Story Lore Portrait */,
+            Color.FromHex(0xccbb99),
+            isLeftSide: false
         ));
 
-
+  
     }
     public override void LoadCompatContent() { }
     public override void FinaliseContent()

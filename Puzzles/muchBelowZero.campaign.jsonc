@@ -7,13 +7,77 @@
       "Location": "The Downriver Quarters",
       "Items": [
         {
-          "Id": "mbc-antipyretic",
+          "Id": "mbz-antipyretic",
           "Type": "Puzzle",
-          "Puzzle": "mbc-antipyretic",
+          "Puzzle": "mbz-antipyretic",
           "Name": "Fever Reducer",
           "Music": "music/Solving3",
           "Fanfare": "sounds/fanfare_solving3",
-          // "IconSmall": "textures/my_campaign/puzzle_select/special_small",
+          "UnlockRequirement": {
+            "Type": "Nothing"
+          },
+          "IconSmall": "textures/puzzle_select/icon_tutorial_small",
+          "Icon": "textures/puzzle_select/icon_tutorial"
+        },
+        {
+          "Id": "mbz-defrosting-earth",
+          "Type": "Puzzle",
+          "Puzzle": "mbz-defrosting-earth",
+          "Name": "Exhaust Port Defrosting",
+          "Music": "music/Solving3",
+          "Fanfare": "sounds/fanfare_solving2",
+          "UnlockRequirement": {
+            "Type": "Nothing"
+          },
+          "IconSmall": "textures/puzzle_select/icon_tutorial_small",
+          "Icon": "textures/puzzle_select/icon_tutorial"
+        },
+        {
+          "Id": "mbz-regal-ice",
+          "Type": "Puzzle",
+          "Puzzle": "mbz-regal-ice",
+          "Name": "Temperature Sensor",
+          "Music": "music/Solving2",
+          "Fanfare": "sounds/fanfare_solving3",
+          "UnlockRequirement": {
+            "Type": "Nothing"
+          },
+          "IconSmall": "textures/puzzle_select/icon_tutorial_small",
+          "Icon": "textures/puzzle_select/icon_tutorial"
+        },
+        {
+          "Id": "mbz-natural-snowflake",
+          "Type": "Puzzle",
+          "Puzzle": "mbz-natural-snowflake",
+          "Name": "Natural Snowflake",
+          "Music": "music/Solving1",
+          "Fanfare": "sounds/fanfare_solving2",
+          "UnlockRequirement": {
+            "Type": "Nothing"
+          },
+          "IconSmall": "textures/puzzle_select/icon_tutorial_small",
+          "Icon": "textures/puzzle_select/icon_tutorial"
+        },
+        {
+          "Id": "mbz-stabilized-water",
+          "Type": "Puzzle",
+          "Puzzle": "mbz-stabilized-water",
+          "Name": "Stabilized Water",
+          "Music": "music/Solving1",
+          "Fanfare": "sounds/fanfare_solving1",
+          "UnlockRequirement": {
+            "Type": "Nothing"
+          },
+          "IconSmall": "textures/puzzle_select/icon_tutorial_small",
+          "Icon": "textures/puzzle_select/icon_tutorial"
+        },
+        {
+          "Id": "mbz-thermoregulation",
+          "Type": "Puzzle",
+          "Puzzle": "mbz-thermoregulation",
+          "Name": "Thermoregulation Tablet",
+          "Music": "music/Solving2",
+          "Fanfare": "sounds/fanfare_solving2",
           "UnlockRequirement": {
             "Type": "Nothing"
           },

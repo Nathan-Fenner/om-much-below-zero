@@ -1,0 +1,17 @@
+Alice: We need to restock the pharmacy. So many trips to the field camp lately.
+Bob: So we need to wait for the next supply shipment?
+Alice: Nah, Radante only ships in what they make, and they only make what they can sell.
+Alice: No customer who can afford Radante prices lives willingly in a place as cold as this.
+Bob: So, something to help deal with the cold?
+Alice: More or less. Best to keep your temperature in the right range.
+Alice: Unfortunately, all the good transmutation engines are busy. You'll need to use the one in the frozen greenhouse.
+Bob: Hm. Maybe someone else wants to do some unlicensed alchemy?
+
+-----------
+
+Bob: Wow, this makes the greenhouse nearly tolerable.
+Bob: It sure seems convenient, but why include ice? Isn't it already cold out?
+Alice: Those jackets are very insulating. They keep the cold out and your body heat in.
+Alice: Out there, careless researchers overheat and pass out more often than they freeze.
+Bob: I'll be careful, then.
+Alice: You'd be the first.

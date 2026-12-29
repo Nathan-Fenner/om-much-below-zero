@@ -1,0 +1,6 @@
+Alice: TODO it's a detector or something, calibrated to work in the icy environment
+
+-----------
+
+Bob: Does it work? Who knows
+

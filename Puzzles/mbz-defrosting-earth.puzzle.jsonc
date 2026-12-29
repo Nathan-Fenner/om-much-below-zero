@@ -1,0 +1,93 @@
+{
+  "Id": "mbz-defrosting-earth",
+  "Name": "<DEFROSTING>",
+  "Permissions": "CoreTools",
+  "Inputs": [
+    {
+      "Atoms": {
+        "0,0": {
+          "Type": "much_below_zero:ice"
+        },
+        "-1,0": {
+          "Type": "om:earth"
+        }
+      },
+      "Bonds": [
+        {
+          "Types": [
+            "om:standard"
+          ],
+          "Pos1": {
+            "Q": -1,
+            "R": 0
+          },
+          "Pos2": {
+            "Q": 0,
+            "R": 0
+          }
+        }
+      ]
+    }
+  ],
+  "Outputs": [
+    {
+      "Atoms": {
+        "0,0": {
+          "Type": "much_below_zero:ice"
+        },
+        "-1,0": {
+          "Type": "om:earth"
+        },
+        "1,0": {
+          "Type": "much_below_zero:ice"
+        }
+      },
+      "Bonds": [
+        {
+          "Types": [
+            "om:standard"
+          ],
+          "Pos1": {
+            "Q": -1,
+            "R": 0
+          },
+          "Pos2": {
+            "Q": 0,
+            "R": 0
+          }
+        },
+        {
+          "Types": [
+            "om:standard"
+          ],
+          "Pos1": {
+            "Q": 0,
+            "R": 0
+          },
+          "Pos2": {
+            "Q": 1,
+            "R": 0
+          }
+        }
+      ]
+    },
+    {
+      "Atoms": {
+        "0,0": {
+          "Type": "om:earth"
+        }
+      }
+    }
+  ],
+  "ProductionInfo": {
+      "Chambers": [
+        // -- optional, defaults to empty
+        {
+            "Pos": { "Q": 0, "R": 0 },
+            "Name": "Large"
+            // The type of the chamber. Valid vanilla values are:
+            // Small, SmallWide, SmallWider, Medium, MediumWide, Large 
+        }
+    ]
+  }
+}

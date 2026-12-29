@@ -1,0 +1,79 @@
+{
+  "Id": "mbz-natural-snowflake",
+  "Name": "\u003CNATURAL SNOWFLAKE\u003E",
+  "Permissions": "AllMechanisms, Bonder, Unbonder, SpeedBonder, BasicSymbols, ResetSymbol, RepeatSymbol, PivotSymbols",
+  "Inputs": [
+    {
+      "Name": "\u003CFreezing Air\u003E",
+      "Atoms": {
+        "0,0": { "Type": "much_below_zero:ice" },
+        "1,0": { "Type": "om:air" }
+      },
+      "Bonds": [
+        {
+          "Types": ["om:standard"],
+          "Pos1": { "Q": 0, "R": 0 },
+          "Pos2": { "Q": 1, "R": 0 }
+        }
+      ]
+    },
+    { "Atoms": { "0,0": { "Type": "om:water" } } }
+  ],
+  "Outputs": [
+    {
+      "Name": "\u003CIce Crystal\u003E",
+      "Atoms": {
+        "1,-1": { "Type": "much_below_zero:ice" },
+        "0,0": { "Type": "much_below_zero:ice" },
+        "0,1": { "Type": "much_below_zero:ice" },
+        "1,1": { "Type": "much_below_zero:ice" },
+        "2,0": { "Type": "much_below_zero:ice" },
+        "2,-1": { "Type": "much_below_zero:ice" }
+      },
+      "Bonds": [
+        {
+          "Types": ["om:standard"],
+          "Pos1": { "Q": 1, "R": -1 },
+          "Pos2": { "Q": 2, "R": -1 }
+        },
+        {
+          "Types": ["om:standard"],
+          "Pos1": { "Q": 2, "R": -1 },
+          "Pos2": { "Q": 2, "R": 0 }
+        },
+        {
+          "Types": ["om:standard"],
+          "Pos1": { "Q": 1, "R": 1 },
+          "Pos2": { "Q": 2, "R": 0 }
+        },
+        {
+          "Types": ["om:standard"],
+          "Pos1": { "Q": 0, "R": 1 },
+          "Pos2": { "Q": 1, "R": 1 }
+        },
+        {
+          "Types": ["om:standard"],
+          "Pos1": { "Q": 0, "R": 0 },
+          "Pos2": { "Q": 0, "R": 1 }
+        },
+        {
+          "Types": ["om:standard"],
+          "Pos1": { "Q": 0, "R": 0 },
+          "Pos2": { "Q": 1, "R": -1 }
+        }
+      ]
+    },
+    { "Atoms": { "0,0": { "Type": "om:air" } } }
+  ],
+  "ProductionInfo": {
+    "Chambers": [
+      // -- optional, defaults to empty
+      {
+        "Pos": { "Q": 0, "R": 0 },
+        "Name": "Large"
+        // The type of the chamber. Valid vanilla values are:
+        // Small, SmallWide, SmallWider, Medium, MediumWide, Large
+      }
+    ]
+  }
+}
